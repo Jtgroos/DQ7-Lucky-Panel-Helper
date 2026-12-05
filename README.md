@@ -141,6 +141,10 @@ the app cannot confirm a swap sequence, it reports the issue and withholds a
 reliable solution rather than showing a potentially incorrect card name.
 Identical copies of the same artwork cannot be distinguished from each other.
 
+## Uninstall
 
+Run the uninstall_lucky_panel.bat to remove any files placed outside of the downloaded folder.
+
+if you do not want python installed anymore after this. remove it via windows build in app uninstall.
 
 If anyone has a way to make this way better with a Subscription to AI for example then feel free but Make sure to Credit me for the "ground" work
