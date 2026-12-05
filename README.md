@@ -33,7 +33,7 @@ The card library starts empty and stays on each user's computer. Users can name
 unrecognized cards during play or use **Bulk add images** to add their own
 examples. ( Or use the zip incl, AI did not like me using SE images but the wiki has them too so i think it wil be fine )
 
-NOTE: No all cards might be in the list yet, the app wil try to match closes but if i never got it then you wil have to add it your self via the add bulk button (Only upload the new and make sure the item name is used for the file name.)
+NOTE: Not all cards might be in the list yet, the app wil try to match closest but if i never got it, then you wil have to add it yourself via the add bulk button (Only upload the new and make sure the item name is used for the file name.)
 After press retry
 
 The app enables per-monitor DPI awareness before opening its window so window
