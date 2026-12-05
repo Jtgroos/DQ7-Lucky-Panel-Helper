@@ -1,3 +1,9 @@
+Before you Read:
+
+Yes this was made vibecoded, by Github Copliot
+
+Also this app is not always 100% right on the card swaps, but it still beats recording with your phone 100% of the time.
+
 # Lucky Panel Live Solver
 
 A local Windows desktop helper for Dragon Quest VII Reimagined Lucky Panel. It
@@ -9,7 +15,7 @@ It only observes and recommends a flip order; all gameplay remains manual.
 
 - Windows 10/11
 - Python 3.10+
-- PS Remote Play open with the full board visible
+- PS Remote Play open with the full board visible ( app running in FullScreen )
 
 ### Download and run
 
@@ -25,9 +31,10 @@ It only observes and recommends a flip order; all gameplay remains manual.
 
 The card library starts empty and stays on each user's computer. Users can name
 unrecognized cards during play or use **Bulk add images** to add their own
-examples. The app does not require the repository's local image folder.
-The local image folder and recordings are excluded from Git because the app
-does not need them; only publish game artwork or video if you have permission.
+examples. ( Or use the zip incl, AI did not like me using SE images but the wiki has them too so i think it wil be fine )
+
+NOTE: No all cards might be in the list yet, the app wil try to match closes but if i never got it then you wil have to add it your self via the add bulk button (Only upload the new and make sure the item name is used for the file name.)
+After press retry
 
 The app enables per-monitor DPI awareness before opening its window so window
 bounds and screen captures use physical pixels on high-resolution displays.
@@ -133,3 +140,7 @@ clearly stronger than matches to differently named cards. If a match is ambiguou
 the app cannot confirm a swap sequence, it reports the issue and withholds a
 reliable solution rather than showing a potentially incorrect card name.
 Identical copies of the same artwork cannot be distinguished from each other.
+
+
+
+If anyone has a way to make this way better with a Subscription to AI for example then feel free but Make sure to Credit me for the "ground" work
