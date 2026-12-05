@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+
+# Local card data and legacy tooling
+card_library.npz
+special_templates.npz
+uninstall_virtual_controller.ps1
+
+# Local game images and recordings are not needed to run the app.
+/Image/
+/*.mp4
+/Solver unreable.png

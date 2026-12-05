@@ -1,0 +1,5 @@
+opencv-python>=4.8
+numpy>=1.24
+Pillow>=10
+dxcam>=0.3.0,<0.4; sys_platform == "win32"
+winotify>=1.1.0; sys_platform == "win32"
